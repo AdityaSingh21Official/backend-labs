@@ -51,7 +51,7 @@ async function askAssistant(data) {
 
 const requestBody = z.object({
   job_description: z.string().trim().max(2500),
-  role: z.enum(["engineering", "design", "product", "data"]).nullable(),
+  role: z.enum(["engineering", "design", "product", "data", ""]),
 });
 
 async function parsingManager(req, res) {
